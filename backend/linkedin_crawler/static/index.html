@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn L&D Trend Crawler & Analyzer</title>
+    <!-- Google Fonts: Outfit & Inter for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Chart.js for premium interactive visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glass-bg-elements">
+        <div class="bg-circle bg-blue"></div>
+        <div class="bg-circle bg-purple"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-logo">
+                <i data-lucide="trending-up" class="logo-icon"></i>
+                <div class="logo-text">
+                    <h1>L&amp;D Trend Finder</h1>
+                    <span>LinkedIn &amp; Media Intelligence Engine</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="btn-past-reports" class="action-btn-secondary" title="과거 분석 보고서 아카이브">
+                    <i data-lucide="folder-kanban"></i>
+                    <span>분석 이력</span>
+                </button>
+                <button id="btn-settings" class="action-btn-secondary" title="링크드인 연동 세션 쿠키 설정">
+                    <i data-lucide="settings"></i>
+                    <span>연동 설정</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN LAYOUT -->
+        <main class="app-main">
+            <!-- STEP 1: TARGET TAG SELECTION -->
+            <section class="card tag-selector-card">
+                <div class="card-header">
+                    <div class="step-badge">STEP 1</div>
+                    <h2>타깃 태그 및 소스 선택</h2>
+                    
+                    <div class="source-config">
+                        <div class="select-group">
+                            <label for="data-source-select">데이터 소스</label>
+                            <select id="data-source-select" class="source-select">
+                                <option value="rss" selected>실시간 RSS 뉴스 피드</option>
+                                <option value="playwright_headed">LinkedIn 로그인 브라우저 수집</option>
+                                <option value="playwright_headless">LinkedIn 저장 세션 수집</option>
+                                <option value="mock">시연 모드 (빠름)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="chk-simulation-mode">
+                            <label for="chk-simulation-mode">
+                                <span class="custom-checkbox"></span>
+                                시연 모드(빠름)
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <!-- Discipline Selector -->
+                    <div class="tag-section">
+                        <div class="tag-section-header">
+                            <h3>직군 <span class="sub-label">(discipline)</span></h3>
+                            <span id="discipline-count" class="count-badge">0개 선택됨</span>
+                        </div>
+                        <div class="tags-container" id="discipline-tags">
+                            <button class="tag-pill" data-type="discipline" data-value="HRD">HRD</button>
+                            <button class="tag-pill" data-type="discipline" data-value="HR">HR</button>
+                            <button class="tag-pill" data-type="discipline" data-value="전략경영">전략경영</button>
+                            <button class="tag-pill" data-type="discipline" data-value="IT-DX">IT-DX</button>
+                            <button class="tag-pill" data-type="discipline" data-value="기타">기타</button>
+                        </div>
+                    </div>
+
+                    <!-- Industry Selector -->
+                    <div class="tag-section">
+                        <div class="tag-section-header">
+                            <h3>산업군 <span class="sub-label">(industry)</span></h3>
+                            <span id="industry-count" class="count-badge">0개 선택됨</span>
+                        </div>
+                        <div class="tags-container" id="industry-tags">
+                            <button class="tag-pill" data-type="industry" data-value="IT/정보통신업">IT/정보통신업</button>
+                            <button class="tag-pill" data-type="industry" data-value="제조생산/건설업">제조생산/건설업</button>
+                            <button class="tag-pill" data-type="industry" data-value="서비스업">서비스업</button>
+                            <button class="tag-pill" data-type="industry" data-value="유통/공급업">유통/공급업</button>
+                            <button class="tag-pill" data-type="industry" data-value="금융/보험업">금융/보험업</button>
+                            <button class="tag-pill" data-type="industry" data-value="기타">기타</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <span id="tag-warning-msg" class="warning-text">태그를 1개 이상 선택하세요.</span>
+                    <button id="btn-run-cycle" class="run-btn" disabled>
+                        <i data-lucide="play" class="btn-icon"></i>
+                        <span>사이클 실행</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- MONITORING CONSOLE & LOGS -->
+            <section id="console-section" class="card console-card hidden">
+                <div class="card-header">
+                    <div class="header-title-with-status">
+                        <span class="status-indicator-pulse"></span>
+                        <h2>크롤링 엔진 실시간 모니터링</h2>
+                    </div>
+                    <button id="btn-minimize-console" class="icon-btn" title="콘솔 접기">
+                        <i data-lucide="minus"></i>
+                    </button>
+                </div>
+                <div class="card-body console-body" id="console-logs-container">
+                    <!-- Dynamic logs here -->
+                </div>
+                <div class="console-progress-bar">
+                    <div id="console-progress-fill" class="progress-fill"></div>
+                </div>
+            </section>
+
+            <!-- ANALYTICS DASHBOARD -->
+            <section id="analytics-section" class="analytics-layout hidden">
+                <!-- STAT CARDS -->
+                <div class="stat-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper blue">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label">분석 포스트 수</span>
+                            <h3 id="stat-total-analyzed">0</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper purple">
+                            <i data-lucide="cpu"></i>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label">AX/DX 트렌드 비중</span>
+                            <h3 id="stat-ax-ratio">0%</h3>
+                        </div>
+                        <div class="stat-progress-bar">
+                            <div id="stat-ax-fill" class="stat-fill purple-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper green">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label">외부 위탁 교육 선호도</span>
+                            <h3 id="stat-external-ratio">0%</h3>
+                        </div>
+                        <div class="stat-progress-bar">
+                            <div id="stat-external-fill" class="stat-fill green-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DETAILED CHARTS & TOPICS -->
+                <div class="dashboard-grid">
+                    <!-- Chart Card -->
+                    <div class="card chart-card-wrapper">
+                        <div class="card-header">
+                            <i data-lucide="bar-chart-3" class="header-icon"></i>
+                            <h2>핵심 트렌드 교육 스킬 TOP 5</h2>
+                        </div>
+                        <div class="card-body chart-body">
+                            <canvas id="skillsChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Topic Badges Card -->
+                    <div class="card topic-card">
+                        <div class="card-header">
+                            <i data-lucide="hash" class="header-icon"></i>
+                            <h2>주요 연계 토픽 키워드</h2>
+                        </div>
+                        <div class="card-body">
+                            <div class="topic-cloud" id="topic-cloud-container">
+                                <!-- Dynamic Topics -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STRATEGIC INSIGHTS -->
+                <div class="card insights-card">
+                    <div class="card-header">
+                        <i data-lucide="lightbulb" class="header-icon yellow"></i>
+                        <h2>L&amp;D 전략적 통찰 및 제안 리포트</h2>
+                        <span class="report-date" id="report-date-str">2026-05-25</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="insights-container" id="insights-list">
+                            <!-- Dynamic Insights -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FEED OF ORIGINAL POSTS -->
+                <div class="feed-section-header">
+                    <i data-lucide="rss"></i>
+                    <h2>크롤링 원본 포스트 &amp; 레퍼런스 피드</h2>
+                </div>
+                <div class="feed-grid" id="posts-feed-container">
+                    <!-- Dynamic Post Cards -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- MODAL: COOKIE SETTINGS -->
+    <div id="modal-settings" class="modal-overlay hidden">
+        <div class="modal-content card">
+            <div class="card-header">
+                <i data-lucide="key" class="header-icon"></i>
+                <h2>LinkedIn 세션 연동 설정</h2>
+                <button id="btn-close-settings" class="icon-btn">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="card-body">
+                <p class="modal-description">
+                    실시간 LinkedIn 크롤러는 로그인 상태의 세션을 필요로 합니다. 아래에 링크드인 쿠키 JSON 데이터를 입력해주세요. 
+                    혹은 빈 채로 실시간 크롤링을 실행하면 로그인 브라우저 창이 실행되어 직접 로그인하실 수 있습니다.
+                </p>
+                <div class="form-group">
+                    <label for="textarea-cookies">세션 쿠키 (JSON Array Format)</label>
+                    <textarea id="textarea-cookies" placeholder='[
+  {
+    "name": "li_at",
+    "value": "YOUR_COOKIE_VALUE_HERE",
+    "domain": ".linkedin.com"
+  }
+]'></textarea>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button id="btn-test-cookies" class="action-btn-secondary">포맷 검증</button>
+                <button id="btn-save-cookies" class="run-btn">저장하기</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIDEBAR: PAST REPORTS ARCHIVE -->
+    <div id="sidebar-reports" class="sidebar-overlay hidden">
+        <div class="sidebar-content">
+            <div class="sidebar-header">
+                <h2>과거 분석 보고서 이력</h2>
+                <button id="btn-close-reports" class="icon-btn">
+                    <i data-lucide="chevron-right"></i>
+                </button>
+            </div>
+            <div class="sidebar-body" id="past-reports-list">
+                <!-- Dynamic List -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

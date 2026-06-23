@@ -1,0 +1,3294 @@
+{
+  "logs": [
+    {
+      "contact_id": "C-00001",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00002",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00002",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00003",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00004",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00004",
+      "sent_at": "2025-09-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00005",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00006",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00007",
+      "sent_at": "2025-09-23",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00007",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00008",
+      "sent_at": "2024-06-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00009",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00009",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00010",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00011",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00011",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00012",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00012",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00013",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00014",
+      "sent_at": "2025-11-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00015",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00015",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00016",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00016",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00017",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00018",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00019",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00020",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00021",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00022",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00022",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00023",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00024",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00024",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00025",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00025",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00026",
+      "sent_at": "2025-01-16",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00026",
+      "sent_at": "2024-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00027",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00028",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00029",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00029",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00030",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00031",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00032",
+      "sent_at": "2025-12-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00033",
+      "sent_at": "2026-01-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00034",
+      "sent_at": "2025-11-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00034",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00035",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00035",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00036",
+      "sent_at": "2026-04-01",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00036",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00037",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00038",
+      "sent_at": "2026-02-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00039",
+      "sent_at": "2025-10-21",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00040",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00041",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00042",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00042",
+      "sent_at": "2025-09-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00043",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00044",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00045",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00045",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00046",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00047",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00048",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00049",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00050",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00050",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00051",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00052",
+      "sent_at": "2025-11-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00052",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00053",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00054",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00055",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00055",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00056",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00057",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00057",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00058",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00059",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00060",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00061",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00062",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00063",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00064",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00065",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00066",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00067",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00068",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00069",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00070",
+      "sent_at": "2025-09-23",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00071",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00071",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00072",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00073",
+      "sent_at": "2025-09-23",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00074",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00075",
+      "sent_at": "2025-11-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00076",
+      "sent_at": "2026-04-01",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00076",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00077",
+      "sent_at": "2025-01-16",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00078",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00079",
+      "sent_at": "2026-04-01",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00079",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00080",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00081",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00081",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00082",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00082",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00083",
+      "sent_at": "2024-06-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00083",
+      "sent_at": "2024-05-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00084",
+      "sent_at": "2026-04-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00085",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00085",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00086",
+      "sent_at": "2025-12-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00086",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00087",
+      "sent_at": "2026-04-01",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00088",
+      "sent_at": "2026-03-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00089",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00089",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00090",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00091",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00092",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00093",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00094",
+      "sent_at": "2026-04-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00095",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00095",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00096",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00097",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00098",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00099",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00100",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00100",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00101",
+      "sent_at": "2026-03-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00101",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00102",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00102",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00103",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00103",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00104",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00105",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00106",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00106",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00107",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00107",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00108",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00109",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00110",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00111",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00112",
+      "sent_at": "2025-11-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00113",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00114",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00115",
+      "sent_at": "2026-04-01",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00116",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00116",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00117",
+      "sent_at": "2025-06-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00118",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00119",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00120",
+      "sent_at": "2025-11-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00121",
+      "sent_at": "2025-08-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00122",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00123",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00123",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00124",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00125",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00125",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00126",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00126",
+      "sent_at": "2025-09-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00127",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00127",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00128",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00128",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00129",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00130",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00130",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00131",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00131",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00132",
+      "sent_at": "2026-04-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00132",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00133",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00133",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00134",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00135",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00135",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00136",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00137",
+      "sent_at": "2025-10-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00139",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00139",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00140",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00140",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00141",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00142",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00143",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00143",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00144",
+      "sent_at": "2026-04-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00145",
+      "sent_at": "2026-01-28",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00146",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00147",
+      "sent_at": "2025-05-08",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00148",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00148",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00149",
+      "sent_at": "2026-04-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00149",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00150",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00151",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00151",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00152",
+      "sent_at": "2025-09-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00153",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00153",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00154",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00154",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00155",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00156",
+      "sent_at": "2025-05-21",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00157",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00157",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00158",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00159",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00159",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00160",
+      "sent_at": "2025-09-24",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00161",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00162",
+      "sent_at": "2025-09-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00163",
+      "sent_at": "2025-02-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00164",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00164",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00165",
+      "sent_at": "2026-04-01",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00166",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00166",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00167",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00168",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00169",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00170",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00171",
+      "sent_at": "2025-11-17",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00171",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00172",
+      "sent_at": "2025-10-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00173",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00174",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00175",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00176",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00177",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00178",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00178",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00179",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00180",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00181",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00181",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00182",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00182",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00183",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00183",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00184",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00184",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00185",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00186",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00187",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00188",
+      "sent_at": "2026-01-28",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00189",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00190",
+      "sent_at": "2025-10-21",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00191",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00192",
+      "sent_at": "2026-02-25",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00192",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00193",
+      "sent_at": "2026-01-08",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00193",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00194",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00194",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00195",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00195",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00196",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00197",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00198",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00199",
+      "sent_at": "2025-04-28",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00200",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00201",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00202",
+      "sent_at": "2025-11-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00202",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00203",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00204",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00205",
+      "sent_at": "2025-09-23",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00206",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00207",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00208",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00208",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00209",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00210",
+      "sent_at": "2025-07-28",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00211",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00212",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00213",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00214",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00215",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00216",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00217",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00217",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00218",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00218",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00219",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00219",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00221",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00222",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00223",
+      "sent_at": "2026-04-01",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00223",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00224",
+      "sent_at": "2025-09-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00225",
+      "sent_at": "2026-01-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00226",
+      "sent_at": "2025-06-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00227",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00228",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00229",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00229",
+      "sent_at": "2025-09-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00230",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00230",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00231",
+      "sent_at": "2025-10-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00232",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00233",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00234",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00235",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00236",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00237",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00238",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00238",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00239",
+      "sent_at": "2025-07-31",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00239",
+      "sent_at": "2025-06-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00240",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00240",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00241",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00241",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00242",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00243",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00243",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00244",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00245",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00245",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00246",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00247",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00248",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00249",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00250",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00251",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00252",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00253",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00254",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00255",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00256",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00256",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00257",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00258",
+      "sent_at": "2026-03-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00258",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00259",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00259",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00260",
+      "sent_at": "2025-12-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00261",
+      "sent_at": "2025-04-25",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00261",
+      "sent_at": "2025-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00262",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00263",
+      "sent_at": "2025-09-24",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00264",
+      "sent_at": "2026-03-16",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00265",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00266",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00267",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00268",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00269",
+      "sent_at": "2025-09-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00269",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00270",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00271",
+      "sent_at": "2025-01-16",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00271",
+      "sent_at": "2024-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00272",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00272",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00273",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00275",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00276",
+      "sent_at": "2026-04-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00277",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00278",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00279",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00280",
+      "sent_at": "2025-04-25",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00281",
+      "sent_at": "2025-11-17",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00283",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00284",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00285",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00286",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00287",
+      "sent_at": "2026-01-08",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00288",
+      "sent_at": "2026-01-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00289",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00290",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00291",
+      "sent_at": "2026-04-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00292",
+      "sent_at": "2026-04-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00292",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00293",
+      "sent_at": "2026-04-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00294",
+      "sent_at": "2025-11-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00295",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00296",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00296",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00297",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00297",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00298",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00299",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00299",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00300",
+      "sent_at": "2025-10-21",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00300",
+      "sent_at": "2025-09-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00301",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00301",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00302",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00303",
+      "sent_at": "2025-03-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00304",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00305",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00305",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00307",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00308",
+      "sent_at": "2024-05-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00309",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00309",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00310",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00311",
+      "sent_at": "2025-01-16",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00312",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00312",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00313",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00314",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00315",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00316",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00317",
+      "sent_at": "2026-04-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00318",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00318",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00319",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00320",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00321",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00322",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00322",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00323",
+      "sent_at": "2025-05-21",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00324",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00325",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00325",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00326",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00327",
+      "sent_at": "2025-05-21",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00328",
+      "sent_at": "2025-02-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00328",
+      "sent_at": "2025-01-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00329",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00330",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00331",
+      "sent_at": "2025-08-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00332",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00332",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00333",
+      "sent_at": "2026-03-27",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00334",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00335",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00336",
+      "sent_at": "2026-02-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00336",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00337",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00337",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00338",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00338",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00339",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00340",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00340",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00341",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00341",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00342",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00343",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00344",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00345",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00345",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00346",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00346",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00347",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00348",
+      "sent_at": "2026-02-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00349",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00350",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00350",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00351",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00351",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00352",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00353",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00354",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00354",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00355",
+      "sent_at": "2025-11-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00356",
+      "sent_at": "2025-10-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00357",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00358",
+      "sent_at": "2026-03-17",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00358",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00359",
+      "sent_at": "2026-04-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00360",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00360",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00361",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00362",
+      "sent_at": "2026-04-27",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00363",
+      "sent_at": "2025-12-02",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00364",
+      "sent_at": "2024-12-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00365",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00366",
+      "sent_at": "2025-09-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00366",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00367",
+      "sent_at": "2025-09-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00367",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00368",
+      "sent_at": "2024-04-24",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00369",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00369",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00370",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00370",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00371",
+      "sent_at": "2025-09-24",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00371",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00372",
+      "sent_at": "2025-09-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00372",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00373",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00373",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00374",
+      "sent_at": "2026-02-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00375",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00376",
+      "sent_at": "2026-03-16",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00377",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00377",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00378",
+      "sent_at": "2026-02-24",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00379",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00379",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00380",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00381",
+      "sent_at": "2025-11-04",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00381",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00382",
+      "sent_at": "2026-01-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00382",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00383",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00383",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00384",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00385",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00386",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00386",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00387",
+      "sent_at": "2024-08-28",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00388",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00389",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00389",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00390",
+      "sent_at": "2025-10-31",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00391",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00392",
+      "sent_at": "2025-06-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00393",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00394",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00395",
+      "sent_at": "2025-11-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00396",
+      "sent_at": "2026-01-28",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00397",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00398",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00399",
+      "sent_at": "2026-04-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00400",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00401",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00402",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00403",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00404",
+      "sent_at": "2025-11-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00404",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00405",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00405",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00406",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00406",
+      "sent_at": "2025-09-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00407",
+      "sent_at": "2023-12-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00408",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00408",
+      "sent_at": "2025-09-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00409",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00409",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00410",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00410",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00411",
+      "sent_at": "2026-01-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00412",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00413",
+      "sent_at": "2024-03-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00414",
+      "sent_at": "2026-04-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00414",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00415",
+      "sent_at": "2025-05-08",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00415",
+      "sent_at": "2025-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00416",
+      "sent_at": "2026-01-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00416",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00417",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00418",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00418",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00419",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00420",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00420",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00421",
+      "sent_at": "2026-05-11",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00422",
+      "sent_at": "2026-04-25",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00423",
+      "sent_at": "2025-08-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00424",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00424",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00425",
+      "sent_at": "2025-09-08",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00426",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00427",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00428",
+      "sent_at": "2025-01-16",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00428",
+      "sent_at": "2024-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00429",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00430",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00431",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00432",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00432",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00433",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00434",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00434",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00435",
+      "sent_at": "2025-09-08",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00435",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00436",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00436",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00437",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00438",
+      "sent_at": "2025-08-26",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00438",
+      "sent_at": "2025-07-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00439",
+      "sent_at": "2025-09-24",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00439",
+      "sent_at": "2025-08-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00440",
+      "sent_at": "2025-03-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00441",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00441",
+      "sent_at": "2025-11-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00442",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00443",
+      "sent_at": "2025-11-17",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00444",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00445",
+      "sent_at": "2024-12-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00446",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00447",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00448",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00449",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00450",
+      "sent_at": "2026-04-28",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00451",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00451",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00452",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00453",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00454",
+      "sent_at": "2025-11-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00454",
+      "sent_at": "2025-10-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00455",
+      "sent_at": "2025-09-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00456",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00457",
+      "sent_at": "2025-10-30",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00458",
+      "sent_at": "2026-04-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00459",
+      "sent_at": "2025-10-20",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00460",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00460",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00461",
+      "sent_at": "2025-12-02",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00462",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00463",
+      "sent_at": "2025-12-03",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00464",
+      "sent_at": "2025-12-10",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00465",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00466",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00467",
+      "sent_at": "2025-09-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00468",
+      "sent_at": "2025-12-18",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00469",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00472",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00472",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00473",
+      "sent_at": "2026-01-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00473",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00474",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00474",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00475",
+      "sent_at": "2025-09-24",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00476",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00476",
+      "sent_at": "2025-12-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00477",
+      "sent_at": "2026-05-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00478",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00479",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00480",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00481",
+      "sent_at": "2024-12-19",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00482",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00483",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00483",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00484",
+      "sent_at": "2026-05-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00485",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00486",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00487",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00488",
+      "sent_at": "2026-05-14",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00489",
+      "sent_at": "2026-05-06",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00489",
+      "sent_at": "2026-04-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00490",
+      "sent_at": "2026-05-13",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00491",
+      "sent_at": "2026-03-27",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00491",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00492",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00492",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00493",
+      "sent_at": "2026-03-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00493",
+      "sent_at": "2026-02-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00494",
+      "sent_at": "2026-05-12",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00495",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00495",
+      "sent_at": "2026-03-15",
+      "campaign": "TRD-2026-0228"
+    },
+    {
+      "contact_id": "C-00496",
+      "sent_at": "2025-12-05",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00497",
+      "sent_at": "2026-04-07",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00498",
+      "sent_at": "2026-01-29",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00499",
+      "sent_at": "2026-01-22",
+      "campaign": "TRD-2026-0410"
+    },
+    {
+      "contact_id": "C-00500",
+      "sent_at": "2026-04-09",
+      "campaign": "TRD-2026-0410"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "데모 발송용 수신 주소 매핑. people_id → 사전 동의된 실제 이메일. 실 Salesmap 이메일은 redacted라 여기서 매핑. '*'는 매핑 없는 모든 타깃의 기본 수신 주소.",
+  "PERSON_DEMO_0": "seojin064@transientlab.kr",
+  "PERSON_DEMO_1": "ilyh04004@gmail.com",
+  "PERSON_DEMO_2": "kmhappyk@gmail.com",
+  "*": "seojin7764@gmail.com"
+}

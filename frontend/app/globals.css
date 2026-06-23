@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─────────────────────────────────────────────────────────────────────────
+   단일 테마 — 흑백(근블랙 + 뉴트럴 그레이). 색은 "R G B" 채널
+   (tailwind 의 rgb(var() / <alpha>) 패턴용). 상태색(ok/warn/bad)만 최소한의 신호.
+   ───────────────────────────────────────────────────────────────────────── */
+:root {
+  color-scheme: light;
+  --bg: 255 255 255;
+  --surface: 255 255 255;
+  --ink: 24 24 27;
+  --mute: 113 113 122;
+  --soft: 244 244 245;
+  --line: 228 228 231;
+  --accent: 24 24 27;
+  --ok: 21 128 61;
+  --warn: 180 83 9;
+  --bad: 185 28 28;
+  --r-md: 5px;
+  --r-lg: 6px;
+  --r-xl: 8px;
+  --r-2xl: 11px;
+  --shadow-sm: none;
+  --shadow-lg: 0 1px 2px rgb(24 24 27 / 0.05);
+  --font-head: -apple-system, BlinkMacSystemFont, Pretendard, system-ui, sans-serif;
+  --head-tracking: -0.022em;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: rgb(var(--bg));
+    color: rgb(var(--ink));
+  }
+  body {
+    font-feature-settings: "ss01", "tnum";
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-head);
+    letter-spacing: var(--head-tracking);
+  }
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgb(var(--line));
+  border-radius: 4px;
+}
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}

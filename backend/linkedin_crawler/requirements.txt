@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic
+playwright
+beautifulsoup4
+feedparser

@@ -1,0 +1,33 @@
+{
+  "name": "trend-detection-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n be,fe,track,tn -c blue,green,magenta,cyan \"npm:dev:backend\" \"npm:dev:frontend\" \"npm:dev:tracking\" \"npm:dev:tunnel\"",
+    "dev:notunnel": "concurrently -k -n be,fe,track -c blue,green,magenta \"npm:dev:backend\" \"npm:dev:frontend\" \"npm:dev:tracking\"",
+    "dev:backend": "node scripts/dev-backend.js",
+    "dev:frontend": "next dev -p 3000",
+    "dev:tracking": "node scripts/dev-tracking.js",
+    "dev:tunnel": "node scripts/dev-tunnel.js",
+    "db:migrate": "node scripts/db.js migrate",
+    "db:seed": "node scripts/db.js seed",
+    "db:setup": "node scripts/db.js setup",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.19",
+    "concurrently": "8.2.2",
+    "postcss": "8.4.39",
+    "tailwindcss": "3.4.7",
+    "typescript": "5.5.4"
+  }
+}

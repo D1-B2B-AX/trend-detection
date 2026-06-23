@@ -1,0 +1,13 @@
+[
+  {
+    "people_id": "PERSON_000002",
+    "to_email": "your-name+p2@gmail.com",
+    "archetype": "B",
+    "subject": "대성금융(샘플) 교육 담당자님, 1분이면 진단 결과를 보내드립니다",
+    "body_html": "<body><p>안녕하세요. 최근 금융권의 리더십·조직개발 교육 고민이 깊어지고 있습니다.</p><p>대성금융의 현재 상황을 1분 진단으로 점검해보시겠어요?</p><p><a href=\"https://day1company.co.kr/landing/b\">1분 진단 시작하기</a></p><p>감사합니다.<br>Day1 Company 드림</p></body>",
+    "cta": "1분 진단 결과 받기",
+    "approved": true,
+    "opt_out": false,
+    "marketing_consent": true
+  }
+]

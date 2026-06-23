@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+
+# Python
+**/__pycache__/
+**/*.pyc
+backend/.env
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/**/__pycache__/
+# 라이브 실행 상태(채널 등) — PC마다 시드에서 자동 생성. 공유하면 충돌.
+backend/storage/*.json
+backend/trend/storage_state/
+
+# Node frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.vercel/
+# TypeScript 증분 빌드 캐시 — PC마다 달라 충돌 유발
+frontend/*.tsbuildinfo
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Build artifacts
+dist/
+build/
+
+
+# coldmail-send 런타임 산출물 (DB·발송결과·중간 JSON·전용 venv)
+backend/coldmail-send/.venv/
+backend/coldmail-send/tracking_log.db
+backend/coldmail-send/out/
+backend/coldmail-send/content_out.json
+backend/coldmail-send/send_in.json
+backend/coldmail-send/tunnel_url.txt
+backend/coldmail-send/landing/
+
+# 대용량 비식별 원본 DB (82MB, 코드 미참조 · 레포 비대화/민감데이터 커밋 방지)
+# 컬럼 문서(deidentified_db_table_columns.md)는 커밋. 실제 .db는 각 PC/배포에 별도 배치.
+database/*.db
+database/*.sqlite
+database/*.sqlite3

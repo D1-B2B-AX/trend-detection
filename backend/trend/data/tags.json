@@ -1,0 +1,18 @@
+{
+  "_dimension_note": "discipline 필드는 호환을 위해 키명 유지하지만 의미는 '담당업무(역할)'로 교체됨 — HRD/HR/전략경영/IT·DX/기타.",
+  "discipline": [
+    { "id": "hrd", "label": "HRD", "description": "인재개발·교육 — HRD 담당자, 교육팀, L&D Manager" },
+    { "id": "hr", "label": "HR", "description": "인사관리 — 채용·평가·보상·노무·인사정책 담당" },
+    { "id": "strategy-mgmt", "label": "전략경영", "description": "경영기획·전략·사업개발 — 경영진·기획팀" },
+    { "id": "it-dx", "label": "IT·DX", "description": "정보기술·디지털 전환 — CIO/CDO·IT 담당" },
+    { "id": "etc", "label": "기타", "description": "위 4개에 속하지 않는 담당업무 (산업 일반 동향 등)" }
+  ],
+  "industry": [
+    { "id": "it-telecom", "label": "IT/정보통신업", "description": "기술 트렌드·업계 이슈 (자사 DB 최다 업종)" },
+    { "id": "manufacturing-construction", "label": "제조생산/건설업", "description": "산업 경기·정책 동향 — 콜드메일 도입부 공감 포인트" },
+    { "id": "service", "label": "서비스업", "description": "서비스업 시장·인력 동향" },
+    { "id": "distribution-supply", "label": "유통/공급업", "description": "소비 패턴·유통/공급망 변화" },
+    { "id": "finance-insurance", "label": "금융/보험업", "description": "금융 규제·시장 동향" },
+    { "id": "etc", "label": "기타", "description": "위 분류에 속하지 않는 업종" }
+  ]
+}

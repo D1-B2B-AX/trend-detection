@@ -1,0 +1,59 @@
+{
+  "_note": "Day1 익명화 사례 DB. industry는 trend industry 슬러그와 동일 vocabulary, job_function_fit은 contacts.job_function 코드(hrd/hr/dev/dx/strategy/planning/marketing/operations)와 매칭. 실명·민감정보 비노출.",
+  "references": [
+    {
+      "ref_id": "REF-MFG-01",
+      "company_label": "국내 대형 제조사 A",
+      "industry": "manufacturing-construction",
+      "job_function_fit": ["hrd", "planning", "dev"],
+      "summary": "현업 기획팀이 사내 AI 에이전트 교육 후 정기 보고서 작성 시간을 40% 단축",
+      "outcome_metric": "보고서 작성 시간 40% 단축",
+      "source_note": "Day1 자체 수행 프로젝트 (고객사 동의 범위 내 일반화)"
+    },
+    {
+      "ref_id": "REF-MFG-02",
+      "company_label": "중견 부품 제조사 B",
+      "industry": "manufacturing-construction",
+      "job_function_fit": ["hr", "hrd"],
+      "summary": "전사 리스킬링 프로그램으로 생산·품질 직무의 데이터 활용 역량을 표준화",
+      "outcome_metric": "직무 표준 진단 통과율 1.6배",
+      "source_note": "Day1 운영 사례 (일반화)"
+    },
+    {
+      "ref_id": "REF-IT-01",
+      "company_label": "IT 서비스 기업 C",
+      "industry": "it-telecom",
+      "job_function_fit": ["dev", "dx", "planning"],
+      "summary": "개발·기획 공통으로 생성형 AI 활용 PBL 워크숍을 운영해 사내 자동화 과제 12건 도출",
+      "outcome_metric": "현업 자동화 과제 12건 실행",
+      "source_note": "Day1 PBL 워크숍 사례 (일반화)"
+    },
+    {
+      "ref_id": "REF-FIN-01",
+      "company_label": "대형 금융지주 D",
+      "industry": "finance-insurance",
+      "job_function_fit": ["dx", "strategy", "hr"],
+      "summary": "AI 활용 리더십·리스크 거버넌스 과정으로 관리자층의 AI 도입 의사결정 역량을 강화",
+      "outcome_metric": "AI 과제 승인 리드타임 30% 단축",
+      "source_note": "Day1 임원·관리자 과정 사례 (일반화)"
+    },
+    {
+      "ref_id": "REF-SVC-01",
+      "company_label": "전문서비스 기업 E",
+      "industry": "service",
+      "job_function_fit": ["hrd", "hr", "operations"],
+      "summary": "고객 응대 직무 대상 생성형 AI 활용 교육으로 응대 문서 작성 시간을 단축",
+      "outcome_metric": "응대 문서 작성 시간 35% 단축",
+      "source_note": "Day1 직무교육 사례 (일반화)"
+    },
+    {
+      "ref_id": "REF-DIST-01",
+      "company_label": "유통·물류 기업 F",
+      "industry": "distribution-supply",
+      "job_function_fit": ["operations", "dx", "planning"],
+      "summary": "현장 관리자 대상 데이터 기반 운영 교육으로 재고·배차 의사결정을 표준화",
+      "outcome_metric": "현장 의사결정 표준화 지표 개선",
+      "source_note": "Day1 현장 교육 사례 (일반화)"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# 로컬 개발용 Postgres — 각 PC 독립 실행.
+#   docker compose up -d        # 5433 포트로 Postgres 기동(로컬 5432 충돌 회피)
+#   docker compose down         # 중지 (데이터는 볼륨에 보존)
+#   docker compose down -v      # 데이터까지 삭제(초기화)
+#
+# 띄운 뒤 backend/.env 에 아래 줄 추가하면 스택 전체가 Postgres 를 씀(없으면 sqlite/JSON):
+#   DATABASE_URL=postgresql://day1:day1@localhost:5433/day1
+# 그다음 (frontend 디렉터리에서):  npm run db:setup   # 테이블 생성 + 시드
+services:
+  db:
+    image: postgres:16
+    container_name: day1-postgres
+    environment:
+      POSTGRES_DB: day1
+      POSTGRES_USER: day1
+      POSTGRES_PASSWORD: day1
+    ports:
+      - "5433:5432"   # 호스트 5433 → 컨테이너 5432 (로컬 brew Postgres 5432 와 충돌 방지)
+    volumes:
+      - day1_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U day1 -d day1"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  day1_pgdata:

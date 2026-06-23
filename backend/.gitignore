@@ -1,0 +1,21 @@
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+storage/*.json
+# 라이브 실행 상태 — PC마다 시드에서 자동 부트스트랩
+trend/storage_state/
+
+# linkedin_crawler 런타임 — 세션 자격증명(li_at 쿠키)·로그·라이브 캐시 (커밋 금지)
+linkedin_crawler/linkedin_state.json
+linkedin_crawler/cookies.json
+linkedin_crawler/*.log
+linkedin_crawler/linkedin_posts_cache.json
+linkedin_crawler/past_reports.json
+
+# content-generation 런타임 산출물 + 비식별 DB 의존 1회성 생성 스크립트(미커밋)
+content-generation/output/
+content-generation/data/_trends_export.json
+_gen_contacts.py

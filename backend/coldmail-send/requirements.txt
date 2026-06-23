@@ -1,0 +1,7 @@
+# 추적 서버(tracking_server.py)만 Flask 필요. 나머지(init_db/register_sender/send/adapter)는 표준 라이브러리.
+flask>=3.0
+# 배포(Render 등) 시 프로덕션 WSGI 서버. 로컬 dev는 python tracking_server.py(flask 내장 서버) 사용.
+gunicorn>=21.2
+# Postgres 모드(DATABASE_URL)일 때만 사용. sqlite 모드(기본)에선 import 안 됨 — 로컬 데모엔 불필요.
+sqlalchemy>=2.0
+psycopg[binary]>=3.2

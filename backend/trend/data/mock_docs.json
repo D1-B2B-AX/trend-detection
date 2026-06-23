@@ -1,0 +1,450 @@
+[
+  {
+    "doc_id": "hri-001",
+    "source_channel_id": "hr-insight",
+    "title": "2026년 HR 트렌드, AI 기반 직무교육이 표준이 되다",
+    "body": "올해 국내 대기업 HRD 담당자 설문 조사에서 AI 기반 개인 맞춤 직무교육을 도입했거나 도입 예정이라고 응답한 비율이 67%에 달했다. 생성형 AI가 학습자별로 사례·문제를 동적으로 생성하면서, 기존의 일률적 집합 교육에서 적응형 학습으로 무게중심이 옮겨가고 있다. 특히 신입사원 온보딩과 영업 직군 재교육에서 효과 검증 사례가 빠르게 늘었다.",
+    "published_at": "2026-05-18T09:00:00",
+    "url": "https://www.hrinsight.co.kr/news/articleView.html?idxno=ai-jobtraining"
+  },
+  {
+    "doc_id": "mhrd-001",
+    "source_channel_id": "monthly-hrd",
+    "title": "PBL 워크숍, 현업 문제 해결형 교육으로 부상",
+    "body": "프로젝트 기반 학습(PBL)이 단순 강의식 교육의 한계를 넘어 현업 문제를 직접 해결하는 형식으로 진화하고 있다. CDO와 혁신부서가 주도하는 사내 워크숍에서는 AI 도입 과제를 PBL 방식으로 풀어내며 교육과 실무 성과를 동시에 잡는 시도가 늘었다.",
+    "published_at": "2026-05-12T08:30:00",
+    "url": "https://khrd.co.kr/news/pbl-workshop-2026"
+  },
+  {
+    "doc_id": "hrdc-001",
+    "source_channel_id": "hrder-community",
+    "title": "AI 활용 역량, 전 직군 공통 교육 영역으로",
+    "body": "HRDer 커뮤니티에 공유된 사례에 따르면, 영업·재무·생산 등 비IT 직군에도 AI 도구 활용 교육이 의무 과정으로 편입되는 곳이 늘었다. 단순 도구 사용법을 넘어 '업무 맥락에서의 AI 판단·검증' 역량을 어떻게 평가할지가 새로운 과제로 떠올랐다.",
+    "published_at": "2026-05-15T10:00:00",
+    "url": "https://hrder.kr/posts/ai-literacy-cross-function"
+  },
+  {
+    "doc_id": "atd-001",
+    "source_channel_id": "atd",
+    "title": "Generative AI in L&D: 2026 State of the Industry",
+    "body": "ATD's 2026 report shows 72% of organizations now use generative AI in at least one stage of their learning and development workflow, up from 41% in 2025. The biggest adoption areas are personalized learning paths and on-demand coaching agents. Companies still struggle with measuring downstream business impact.",
+    "published_at": "2026-05-10T13:00:00",
+    "url": "https://www.td.org/insights/2026-state-genai-ld"
+  },
+  {
+    "doc_id": "linkedin-001",
+    "source_channel_id": "linkedin-learning-report",
+    "title": "Workplace Learning Report 2026: AI Skills Are the New Baseline",
+    "body": "Across 1,500 L&D leaders surveyed, AI literacy and prompt-engineering have replaced 'digital fluency' as the most-requested skill in corporate learning catalogs. Manufacturers and financial services firms in particular accelerated AI upskilling programs in response to regulatory and competitive pressure.",
+    "published_at": "2026-05-08T16:00:00",
+    "url": "https://learning.linkedin.com/wlr-2026"
+  },
+  {
+    "doc_id": "hbr-001",
+    "source_channel_id": "hbr-korea",
+    "title": "CHRO 어젠다: AI 시대의 조직 재설계",
+    "body": "AI 도입이 단순 도구 차원을 넘어 직무 구조 자체를 재설계하는 단계로 진입했다. 글로벌 컨설팅사 분석에 따르면, CHRO 어젠다 1순위가 'AI 도입 후 직무·조직 재설계'로 바뀌었다. 이는 인사 부서가 IT가 아닌 전략기획 부서와 더 긴밀히 협업해야 함을 의미한다.",
+    "published_at": "2026-05-14T11:00:00",
+    "url": "https://www.hbrkorea.com/article/chro-ai-org-redesign"
+  },
+  {
+    "doc_id": "hbr-002",
+    "source_channel_id": "hbr-korea",
+    "title": "시뮬레이션 기반 리더십 교육, 생성형 AI로 진화",
+    "body": "전통적인 케이스 스터디 중심 리더십 교육이 생성형 AI로 동적 시뮬레이션이 가능해지면서 효과성이 크게 개선되고 있다. 학습자의 의사결정에 따라 시나리오가 분기되어, 추상적 이론 학습이 아닌 의사결정 근육을 단련하는 방식으로 변모하고 있다.",
+    "published_at": "2026-05-09T11:00:00",
+    "url": "https://www.hbrkorea.com/article/genai-leadership-simulation"
+  },
+  {
+    "doc_id": "dbr-001",
+    "source_channel_id": "dbr",
+    "title": "AX(AI Transformation) 진단, 새로운 컨설팅 시장 형성",
+    "body": "조직의 AI 도입 성숙도를 객관적으로 진단하는 'AX 진단' 시장이 빠르게 형성되고 있다. 단순한 기술 도입률을 넘어 데이터 거버넌스·조직 역량·의사결정 프로세스를 종합 평가한다. 대기업 절반 이상이 향후 1년 내 외부 진단 도입 의사를 밝혔다.",
+    "published_at": "2026-05-13T09:00:00",
+    "url": "https://dbr.donga.com/article/view/ax-diagnosis-market"
+  },
+  {
+    "doc_id": "dbr-002",
+    "source_channel_id": "dbr",
+    "title": "DX에서 AX로: 디지털 전환의 다음 단계",
+    "body": "디지털 전환(DX)을 완료했다고 보고한 기업들의 다음 과제는 AI 전환(AX)이다. 클라우드·데이터 인프라가 갖춰진 기업일수록 AX 도입 속도가 빠르며, 이 과정에서 인재 재교육이 가장 큰 병목으로 꼽혔다.",
+    "published_at": "2026-05-07T09:00:00",
+    "url": "https://dbr.donga.com/article/view/dx-to-ax"
+  },
+  {
+    "doc_id": "moel-001",
+    "source_channel_id": "moel",
+    "title": "고용노동부, AI 활용 직업훈련 지원 확대 발표",
+    "body": "고용노동부는 2026년 하반기부터 AI 활용 능력 향상을 위한 직업훈련에 추가 보조금을 지원한다고 밝혔다. 중소기업의 재직자 AI 교육에 1인당 최대 50만원이 지원되며, 제조업 분야는 별도 트랙으로 운영된다.",
+    "published_at": "2026-05-16T15:00:00",
+    "url": "https://www.moel.go.kr/news/enewsView.do?ai-training-subsidy"
+  },
+  {
+    "doc_id": "moel-002",
+    "source_channel_id": "moel",
+    "title": "산업안전 교육 의무화, 제조업 중심으로 강화",
+    "body": "중대재해처벌법 시행 후속 조치로 제조업의 안전 교육 시간이 분기당 추가 확대된다. 사고 다발 업종은 외부 전문 강사 활용이 의무화되며, 기업은 분기 보고 의무를 진다.",
+    "published_at": "2026-05-05T14:00:00",
+    "url": "https://www.moel.go.kr/news/enewsView.do?safety-training"
+  },
+  {
+    "doc_id": "etnews-001",
+    "source_channel_id": "etnews",
+    "title": "삼성·SK, 반도체 라인 작업자 AI 교육 도입 본격화",
+    "body": "삼성전자와 SK하이닉스가 반도체 생산 라인 작업자 대상 AI 활용 교육을 본격 도입했다. 데이터 해석과 이상 탐지 판단을 작업자가 직접 수행할 수 있도록 직무 재설계와 교육을 함께 추진 중이다. 향후 2년 내 전 사업장 확대 예정.",
+    "published_at": "2026-05-17T08:00:00",
+    "url": "https://www.etnews.com/202605170001"
+  },
+  {
+    "doc_id": "etnews-002",
+    "source_channel_id": "etnews",
+    "title": "반도체 보조금 지급 본격화…장비 기업 수혜 전망",
+    "body": "정부의 반도체 특별법에 따른 보조금이 6월부터 본격 집행된다. 장비·소재 기업 중심으로 수혜가 예상되며, 중견 팹리스 기업도 R&D 인력 채용 가속화 계획을 밝혔다.",
+    "published_at": "2026-05-11T10:00:00",
+    "url": "https://www.etnews.com/202605110001"
+  },
+  {
+    "doc_id": "dt-001",
+    "source_channel_id": "dt",
+    "title": "기업용 LLM 시장 경쟁 심화, 비용 효율이 관건",
+    "body": "기업용 거대 언어 모델(LLM) 시장에서 비용 효율과 도메인 특화 성능이 주요 차별화 포인트가 되고 있다. 자체 데이터로 파인튜닝한 모델을 운영하는 기업이 늘었으며, 운영 인력 양성이 새로운 수요로 떠올랐다.",
+    "published_at": "2026-05-12T10:00:00",
+    "url": "https://www.dt.co.kr/contents.html?article_no=enterprise-llm"
+  },
+  {
+    "doc_id": "byline-001",
+    "source_channel_id": "byline",
+    "title": "AI 에이전트 시대, 조직은 어떻게 준비해야 하나",
+    "body": "단순 챗봇을 넘어 자율적으로 업무를 수행하는 AI 에이전트가 본격적으로 도입되고 있다. 이를 운영·검증하는 인력 역량이 새로운 화두로 떠올랐고, 사내 교육 체계도 '사용자' 중심에서 '운영자' 중심으로 전환되고 있다.",
+    "published_at": "2026-05-19T12:00:00",
+    "url": "https://byline.network/2026/05/ai-agent-org"
+  },
+  {
+    "doc_id": "zdnet-001",
+    "source_channel_id": "zdnet-korea",
+    "title": "생성형 AI 도입률, 대기업 89%로 확대",
+    "body": "국내 대기업의 생성형 AI 도입률이 89%까지 확대되었다는 조사 결과가 나왔다. 다만 실질적 업무 적용 단계까지 도달한 비율은 35%에 그쳐, 도입과 활용 사이의 격차를 줄이는 것이 향후 과제로 꼽혔다.",
+    "published_at": "2026-05-09T10:00:00",
+    "url": "https://zdnet.co.kr/view/?no=20260509-genai-adoption"
+  },
+  {
+    "doc_id": "kiet-001",
+    "source_channel_id": "kiet",
+    "title": "2026 산업 전망: 반도체·이차전지 호조, 화학 둔화",
+    "body": "KIET 산업연구원의 2026년 산업 전망 보고서에 따르면 반도체·이차전지 부문은 글로벌 수요 회복으로 호조가 이어진다. 반면 석유화학은 중국 증설 영향으로 둔화 흐름. 제조 분야 인력 재배치와 재교육 수요가 클 전망.",
+    "published_at": "2026-05-06T09:00:00",
+    "url": "https://www.kiet.re.kr/research/2026-outlook"
+  },
+  {
+    "doc_id": "ksia-001",
+    "source_channel_id": "ksia",
+    "title": "반도체 산업, 첨단 패키징 인력난 심화",
+    "body": "첨단 패키징(Advanced Packaging) 수요가 폭증하면서 관련 엔지니어 인력난이 심화되고 있다. 협회는 산학협력 재교육 과정 확대와 사내 부트캠프 운영을 회원사에 권고했다.",
+    "published_at": "2026-05-10T11:00:00",
+    "url": "https://www.ksia.or.kr/news/advanced-packaging-talent"
+  },
+  {
+    "doc_id": "hk-001",
+    "source_channel_id": "hankyung-industry",
+    "title": "제조업 디지털 전환, 현장 인력 재교육이 관건",
+    "body": "스마트팩토리 확산에도 불구하고 현장 인력의 디지털 역량 격차가 도입 효과를 제약하는 사례가 보고되었다. 산업계는 단순 시스템 도입을 넘어 작업자 재교육 프로그램 병행이 필수라고 지적했다.",
+    "published_at": "2026-05-15T08:00:00",
+    "url": "https://www.hankyung.com/industry/article/manufacturing-dx-2026"
+  },
+  {
+    "doc_id": "mk-001",
+    "source_channel_id": "mk-finance",
+    "title": "디지털 자산 규제안 국회 통과 임박",
+    "body": "디지털 자산 기본법 제정안이 5월 임시국회 처리를 앞두고 있다. 가상자산 사업자에 대한 자본 요건과 리스크 관리 의무가 강화되며, 금융권의 컴플라이언스 인력 수요가 늘 전망이다.",
+    "published_at": "2026-05-13T16:00:00",
+    "url": "https://www.mk.co.kr/news/economy/digital-asset-bill"
+  },
+  {
+    "doc_id": "kif-001",
+    "source_channel_id": "kif",
+    "title": "금융권 AI 도입, 리스크 거버넌스가 차별화 요인",
+    "body": "한국금융연구원 보고서에 따르면, 금융권 AI 도입 성공의 관건은 모델 리스크 거버넌스로 나타났다. 단순 도입 사례를 넘어 모델 검증·감사 체계를 갖춘 곳이 실질 효과를 보고 있다.",
+    "published_at": "2026-05-11T14:00:00",
+    "url": "https://www.kif.re.kr/research/ai-risk-governance"
+  },
+  {
+    "doc_id": "yakup-001",
+    "source_channel_id": "yakup",
+    "title": "신약 개발 AI 도입, 임상 단계까지 확대",
+    "body": "제약사들의 AI 활용이 후보물질 발굴을 넘어 임상시험 설계 단계까지 확대되고 있다. 식약처도 AI 활용 임상 가이드라인 초안을 공개해, 향후 인허가 절차에 본격 반영될 예정이다.",
+    "published_at": "2026-05-14T10:00:00",
+    "url": "https://www.yakup.com/news/clinical-ai-expansion"
+  },
+  {
+    "doc_id": "cosin-001",
+    "source_channel_id": "kmac",
+    "title": "바이오 인력 양성, 융합형 교육과정으로 재편",
+    "body": "전통적 생명공학 인력 양성 방식에서 벗어나 AI·데이터 분석을 결합한 융합형 교육과정 도입이 빨라지고 있다. 정부 R&D 예산도 융합 인력 양성 트랙에 집중 배분될 예정이다.",
+    "published_at": "2026-05-08T09:00:00",
+    "url": "https://www.cosinkorea.com/news/convergence-bio-talent"
+  },
+  {
+    "doc_id": "hrdnet-001",
+    "source_channel_id": "hrd-net",
+    "title": "내일배움카드, AI·반도체 과정 수강 급증",
+    "body": "정부 직업훈련 포털 HRD-Net 통계에 따르면, 2026년 1분기 내일배움카드 수강 신청에서 AI와 반도체 관련 과정이 전년 대비 각각 142%, 88% 증가했다. 재취업뿐 아니라 재직자 자기계발 수요도 두드러진다.",
+    "published_at": "2026-05-04T10:00:00",
+    "url": "https://www.hrd.go.kr/hrdp/notice/ai-semiconductor-courses"
+  },
+  {
+    "doc_id": "mhrd-002",
+    "source_channel_id": "monthly-hrd",
+    "title": "마이크로러닝 효과 검증 — 신입 영업 직군에서 입증",
+    "body": "한 통신사 사례에서 5분 단위 마이크로러닝 콘텐츠를 적용한 신입 영업 직군은 기존 집합 교육 대비 6개월 후 성과 지표가 22% 높게 나타났다. 짧은 학습 단위와 즉시 적용 가능한 스크립트가 효과의 핵심으로 분석됐다.",
+    "published_at": "2026-05-17T09:00:00",
+    "url": "https://khrd.co.kr/news/microlearning-sales-2026"
+  },
+  {
+    "doc_id": "hri-002",
+    "source_channel_id": "hr-insight",
+    "title": "사내 학습데이터 통합 — HR 애널리틱스의 다음 단계",
+    "body": "여러 LMS·외부 학습 플랫폼·자격증 이력으로 흩어진 학습데이터를 단일 레이크하우스로 통합하는 사례가 늘었다. CHRO 부서가 데이터 거버넌스를 직접 챙기는 흐름이 뚜렷하며, 그 결과를 보상·승진과 연계한 사례도 나왔다.",
+    "published_at": "2026-05-14T09:00:00",
+    "url": "https://www.hrinsight.co.kr/news/learning-data-integration"
+  },
+  {
+    "doc_id": "hri-003",
+    "source_channel_id": "hr-insight",
+    "title": "교육 ROI 측정, 비즈니스 임팩트 지표로 전환",
+    "body": "교육 효과를 학습자 만족도(레벨1)·테스트 점수(레벨2)에 머무르지 않고, 영업 전환율·생산성·이탈률 같은 비즈니스 임팩트(레벨4)로 측정하는 흐름이 강해졌다. 일부 기업은 학습 데이터와 HRIS·CRM을 직접 연결해 자동 측정 파이프라인을 구축했다.",
+    "published_at": "2026-05-11T09:00:00",
+    "url": "https://www.hrinsight.co.kr/news/learning-roi-business-impact"
+  },
+  {
+    "doc_id": "hrdnet-002",
+    "source_channel_id": "hrd-net",
+    "title": "직무별 디지털 역량 진단, 산업 표준화 추진",
+    "body": "고용노동부와 산업인력공단은 직무군별 디지털 역량 진단 표준을 마련하고, 2026년 하반기부터 시범 운영한다. 진단 결과는 내일배움카드 교육 추천과 직접 연동될 예정이다.",
+    "published_at": "2026-05-13T11:00:00",
+    "url": "https://www.hrd.go.kr/hrdp/notice/digital-competency-standard"
+  },
+  {
+    "doc_id": "atd-002",
+    "source_channel_id": "atd",
+    "title": "Skills-Based Organization adoption hits 38% of Fortune 500",
+    "body": "ATD's 2026 benchmark report finds that 38% of Fortune 500 firms now publicly describe themselves as 'skills-based organizations,' up from 19% in 2024. Adoption correlates strongly with formal skills taxonomies and internal talent marketplace platforms.",
+    "published_at": "2026-05-12T13:00:00",
+    "url": "https://www.td.org/insights/skills-based-org-2026"
+  },
+  {
+    "doc_id": "linkedin-002",
+    "source_channel_id": "linkedin-learning-report",
+    "title": "Skills-first hiring overtakes degree filters at 56% of organizations",
+    "body": "LinkedIn data shows 56% of large organizations have removed degree requirements from at least one job family in 2026, up from 31% in 2024. Skills-based hiring is most advanced in tech and customer-facing roles; manufacturing and finance lag but are accelerating.",
+    "published_at": "2026-05-09T16:00:00",
+    "url": "https://learning.linkedin.com/skills-first-hiring-2026"
+  },
+  {
+    "doc_id": "linkedin-003",
+    "source_channel_id": "linkedin-learning-report",
+    "title": "Coaching at scale becomes the top L&D investment in 2026",
+    "body": "Coaching — both human-delivered and AI-assisted — has overtaken instructor-led training as the single largest L&D budget line item among surveyed enterprises. The shift is driven by demand for 1:1 development at scale and the maturation of AI coaching platforms.",
+    "published_at": "2026-05-07T16:00:00",
+    "url": "https://learning.linkedin.com/coaching-at-scale-2026"
+  },
+  {
+    "doc_id": "hbr-003",
+    "source_channel_id": "hbr-korea",
+    "title": "ISSB 인적자본 공시 의무화 — CHRO 어젠다 1순위로 부상",
+    "body": "ISSB(국제지속가능성기준위원회) 인적자본 공시 기준이 2027년부터 단계적 의무화된다. 이직률·교육 투자·다양성 지표가 공시 항목에 포함되며, CHRO 부서가 재무·법무와 협업해 데이터 수집 체계를 갖추기 시작했다.",
+    "published_at": "2026-05-16T11:00:00",
+    "url": "https://www.hbrkorea.com/article/issb-human-capital"
+  },
+  {
+    "doc_id": "hbr-004",
+    "source_channel_id": "hbr-korea",
+    "title": "AI 윤리·리스크 관리 — CDO의 새 책무",
+    "body": "AI 도입 확산과 함께 모델 편향·환각·데이터 유출 리스크가 임원급 안건이 되었다. 기존 CDO 역할에 윤리·리스크 책임이 더해지고 있으며, 별도 AI 거버넌스 위원회를 신설한 기업이 늘었다.",
+    "published_at": "2026-05-08T11:00:00",
+    "url": "https://www.hbrkorea.com/article/cdo-ai-ethics"
+  },
+  {
+    "doc_id": "dbr-003",
+    "source_channel_id": "dbr",
+    "title": "직무급 전환 가속화 — 호봉제의 종언",
+    "body": "주요 대기업이 호봉제에서 직무급으로 보상 체계를 전환하는 흐름이 두드러진다. 직무 가치 평가 도구 도입과 시장 임금 벤치마크 정비가 핵심 과제로 부상했고, 이 과정에서 HRD 부서의 직무 모델링 역량이 새로운 병목으로 지목됐다.",
+    "published_at": "2026-05-12T09:00:00",
+    "url": "https://dbr.donga.com/article/view/job-based-pay"
+  },
+  {
+    "doc_id": "dbr-004",
+    "source_channel_id": "dbr",
+    "title": "LMS의 진화 — 단일 시스템에서 AI 큐레이션 허브로",
+    "body": "기존 LMS가 콘텐츠 카탈로그 역할에 머물렀다면, 새 세대 학습 플랫폼은 학습자의 직무·이력·관심사를 바탕으로 콘텐츠를 동적으로 큐레이션한다. 자체 콘텐츠뿐 아니라 외부 MOOC·내부 위키·튜토리얼을 통합 추천하는 구조다.",
+    "published_at": "2026-05-06T09:00:00",
+    "url": "https://dbr.donga.com/article/view/lms-ai-curation"
+  },
+  {
+    "doc_id": "moel-003",
+    "source_channel_id": "moel",
+    "title": "정년 연장 사회적 논의 본격화",
+    "body": "고용노동부는 60세 정년의 단계적 연장 방안에 대한 사회적 대화 기구 발족을 발표했다. 재고용·임금피크·근로시간 단축 등 보완 제도와 함께 패키지로 논의될 예정이다.",
+    "published_at": "2026-05-15T14:00:00",
+    "url": "https://www.moel.go.kr/news/enewsView.do?retirement-age"
+  },
+  {
+    "doc_id": "byline-002",
+    "source_channel_id": "byline",
+    "title": "사내 GPT 구축 — 데이터 거버넌스가 첫 관문",
+    "body": "기업 자체 데이터로 RAG 기반 사내 GPT를 구축한 사례가 늘었지만, 가장 큰 장벽은 모델이 아니라 데이터 거버넌스다. 권한 분리·민감정보 마스킹·문서 라이프사이클 정책이 갖춰지지 않으면 실서비스 직전에 멈춘다는 보고가 잇따른다.",
+    "published_at": "2026-05-18T12:00:00",
+    "url": "https://byline.network/2026/05/internal-gpt-governance"
+  },
+  {
+    "doc_id": "byline-003",
+    "source_channel_id": "byline",
+    "title": "사이버보안 인력난, 평균 연봉 30% 상승",
+    "body": "기업 AI 도입과 함께 보안 위협 표면도 넓어지면서, 보안 전문 인력 수요가 공급을 크게 초과하고 있다. 채용 시장에서 보안 엔지니어 평균 연봉이 전년 대비 30% 상승했고, 사내 리스킬링 프로그램도 빠르게 확대됐다.",
+    "published_at": "2026-05-10T12:00:00",
+    "url": "https://byline.network/2026/05/security-talent-gap"
+  },
+  {
+    "doc_id": "zdnet-002",
+    "source_channel_id": "zdnet-korea",
+    "title": "RAG 도입률 78%, 환각 문제는 여전",
+    "body": "대기업의 RAG(검색 증강 생성) 도입률이 78%로 늘었지만, 환각 발생률을 5% 이하로 안정화한 곳은 30% 미만이라는 조사 결과가 나왔다. 인덱스 품질·평가 파이프라인이 도입 후 실제 효과를 좌우하는 변수로 지목됐다.",
+    "published_at": "2026-05-13T10:00:00",
+    "url": "https://zdnet.co.kr/view/?no=20260513-rag-adoption"
+  },
+  {
+    "doc_id": "zdnet-003",
+    "source_channel_id": "zdnet-korea",
+    "title": "양자컴퓨팅 상용 클라우드 서비스 국내 출시",
+    "body": "주요 클라우드 사업자가 양자컴퓨팅을 종량제로 제공하는 상용 서비스를 국내 출시했다. 초기 수요는 금융권 포트폴리오 최적화와 신약 후보 물질 시뮬레이션에 집중될 전망이다.",
+    "published_at": "2026-05-05T10:00:00",
+    "url": "https://zdnet.co.kr/view/?no=20260505-quantum-cloud"
+  },
+  {
+    "doc_id": "dt-002",
+    "source_channel_id": "dt",
+    "title": "AI 거버넌스 위원회 신설 기업 급증",
+    "body": "사내 AI 거버넌스 위원회를 별도 신설한 대기업이 2026년 상반기에만 47곳에 달했다. 위원회는 법무·보안·HR·CDO가 공동 참여하는 형태가 일반적이며, 새 AI 도입 안건의 사전 심의를 담당한다.",
+    "published_at": "2026-05-14T10:00:00",
+    "url": "https://www.dt.co.kr/contents.html?article_no=ai-governance-committee"
+  },
+  {
+    "doc_id": "dt-003",
+    "source_channel_id": "dt",
+    "title": "클라우드 비용 최적화(FinOps) 도구 시장 형성",
+    "body": "엔터프라이즈 클라우드 청구서가 매년 두 자릿수 증가하면서, FinOps 전용 도구·서비스 시장이 빠르게 형성되고 있다. 자동 우측 사이즈 조정과 약정 할인 추천이 핵심 기능으로 자리잡았다.",
+    "published_at": "2026-05-06T10:00:00",
+    "url": "https://www.dt.co.kr/contents.html?article_no=finops-market"
+  },
+  {
+    "doc_id": "etnews-003",
+    "source_channel_id": "etnews",
+    "title": "MLOps 플랫폼 시장 5조원 돌파 전망",
+    "body": "글로벌 MLOps 플랫폼 시장이 올해 5조원을 돌파할 것이라는 시장조사 결과가 나왔다. 모델 배포·모니터링·재학습 자동화가 핵심 가치 제안이며, 국내에서도 토종 벤더의 진입이 본격화됐다.",
+    "published_at": "2026-05-09T08:00:00",
+    "url": "https://www.etnews.com/202605090001"
+  },
+  {
+    "doc_id": "etnews-004",
+    "source_channel_id": "etnews",
+    "title": "온디바이스 AI 칩 수요 폭증",
+    "body": "스마트폰·차량·산업용 IoT 기기 전반에 온디바이스 AI 추론을 위한 NPU 채택이 가속화되고 있다. 클라우드 의존도와 지연 시간을 동시에 줄이는 게 목적이며, 관련 반도체 기업들의 수주가 늘었다.",
+    "published_at": "2026-05-04T08:00:00",
+    "url": "https://www.etnews.com/202605040001"
+  },
+  {
+    "doc_id": "ksia-002",
+    "source_channel_id": "ksia",
+    "title": "HBM4 양산 경쟁 가속화",
+    "body": "차세대 고대역폭 메모리 HBM4의 양산 일정이 주요 메모리 3사 사이에서 분기 단위로 앞당겨지고 있다. AI 가속기 수요와 직결되어, 패키징 라인 증설·인력 확보가 동시에 진행되는 양상이다.",
+    "published_at": "2026-05-16T11:00:00",
+    "url": "https://www.ksia.or.kr/news/hbm4-mass-production"
+  },
+  {
+    "doc_id": "kiet-002",
+    "source_channel_id": "kiet",
+    "title": "탄소중립 산업 전환 로드맵 — 2030 마일스톤 수정",
+    "body": "KIET가 발표한 탄소중립 산업 전환 중간점검 보고서는 일부 업종의 2030 감축 목표를 상향 조정해야 한다고 권고했다. 철강·시멘트·정유 부문의 공정 전환 기술 상용화 일정이 핵심 변수로 지목됐다.",
+    "published_at": "2026-05-12T09:00:00",
+    "url": "https://www.kiet.re.kr/research/carbon-neutral-2026"
+  },
+  {
+    "doc_id": "hk-002",
+    "source_channel_id": "hankyung-industry",
+    "title": "글로벌 통상 환경 재편 — 미·중 디커플링 본격화",
+    "body": "주요 핵심 품목에 대한 미·중 양국의 수출 통제 강화로 한국 제조업의 공급망 재설계가 불가피해졌다. 산업부는 5대 핵심 품목 공급망 점검 회의를 정례화한다고 밝혔다.",
+    "published_at": "2026-05-19T08:00:00",
+    "url": "https://www.hankyung.com/industry/article/global-trade-2026"
+  },
+  {
+    "doc_id": "hk-003",
+    "source_channel_id": "hankyung-industry",
+    "title": "D2C 무게중심 이동 — 라이브커머스 정체 속 새로운 채널 전략",
+    "body": "라이브커머스 시장 성장세가 둔화되면서, 브랜드 자체 채널을 통한 D2C(직접 판매) 비중을 늘리는 흐름이 강해졌다. 데이터 자산 확보와 고객 충성도 측면의 이점이 부각됐다.",
+    "published_at": "2026-05-10T08:00:00",
+    "url": "https://www.hankyung.com/industry/article/d2c-shift-2026"
+  },
+  {
+    "doc_id": "hk-004",
+    "source_channel_id": "hankyung-industry",
+    "title": "옴니채널 풀필먼트 — AI 수요예측이 결정타",
+    "body": "오프라인·온라인·즉시배송을 통합하는 옴니채널 풀필먼트에서, 정확한 수요예측이 운영 효율의 결정 변수로 떠올랐다. 주요 유통사들이 자체 데이터로 학습한 예측 모델을 본격 적용하고 있다.",
+    "published_at": "2026-05-07T08:00:00",
+    "url": "https://www.hankyung.com/industry/article/omnichannel-ai"
+  },
+  {
+    "doc_id": "mk-002",
+    "source_channel_id": "mk-finance",
+    "title": "공급망 다변화 — 동남아·인도 비중 확대",
+    "body": "주요 제조업·소비재 기업의 공급망에서 동남아와 인도 비중이 빠르게 확대됐다. 중국 의존도 축소와 인건비·운송비 변화가 복합적으로 작용한 결과로 풀이된다.",
+    "published_at": "2026-05-11T16:00:00",
+    "url": "https://www.mk.co.kr/news/economy/supply-chain-diversification"
+  },
+  {
+    "doc_id": "mk-003",
+    "source_channel_id": "mk-finance",
+    "title": "부동산 PF 구조조정 본격화 — 금융권 충당금 증가",
+    "body": "부동산 PF 사업장 정리가 본격화되면서 은행·증권사·캐피탈의 충당금 적립이 빠르게 늘었다. 정부는 PF 옥석 가리기와 동시에 정상 사업장의 유동성 지원을 병행한다는 방침이다.",
+    "published_at": "2026-05-09T16:00:00",
+    "url": "https://www.mk.co.kr/news/economy/pf-restructuring"
+  },
+  {
+    "doc_id": "kif-002",
+    "source_channel_id": "kif",
+    "title": "마이데이터 2.0 시행 — 데이터 결합 사례 봇물",
+    "body": "마이데이터 제도가 2.0으로 개편되며 금융·통신·유통 데이터의 결합·재가공이 가능해졌다. 결합 데이터를 활용한 보험 상품 개인화와 자산관리 자동화 사례가 빠르게 등장하고 있다.",
+    "published_at": "2026-05-13T14:00:00",
+    "url": "https://www.kif.re.kr/research/mydata-2"
+  },
+  {
+    "doc_id": "kif-003",
+    "source_channel_id": "kif",
+    "title": "보험사 IFRS17 안정화 단계 진입",
+    "body": "IFRS17 시행 후 회계 시스템 정비를 마친 보험사들이 안정화 단계에 진입했다. 다음 과제로는 보험 부채 시뮬레이션 자동화와 ALM(자산부채관리) 고도화가 꼽힌다.",
+    "published_at": "2026-05-08T14:00:00",
+    "url": "https://www.kif.re.kr/research/ifrs17-stabilization"
+  },
+  {
+    "doc_id": "yakup-002",
+    "source_channel_id": "yakup",
+    "title": "CDMO 위탁생산 수요 사상 최대",
+    "body": "글로벌 바이오 의약품 위탁개발·생산(CDMO) 수요가 사상 최대치를 기록했다. 항체·세포·유전자 치료제 등 모달리티 다변화가 수요 증가를 이끌고 있으며, 국내 CDMO 기업의 수주잔고가 빠르게 늘었다.",
+    "published_at": "2026-05-15T10:00:00",
+    "url": "https://www.yakup.com/news/cdmo-demand-2026"
+  },
+  {
+    "doc_id": "yakup-003",
+    "source_channel_id": "yakup",
+    "title": "유전체 분석 기반 정밀의료 상용화 가속",
+    "body": "차세대 시퀀싱(NGS) 비용 하락과 임상 적용 가이드라인 정비로 유전체 기반 정밀의료의 보험 적용 범위가 확대됐다. 국내 의료기관·제약사 협업 프로젝트가 잇따라 발표됐다.",
+    "published_at": "2026-05-09T10:00:00",
+    "url": "https://www.yakup.com/news/precision-medicine"
+  },
+  {
+    "doc_id": "cosin-002",
+    "source_channel_id": "kmac",
+    "title": "mRNA 플랫폼, 감염병 외 영역으로 확장",
+    "body": "mRNA 백신 기술 플랫폼이 코로나19 이후 감염병뿐 아니라 항암·희귀질환 분야로 빠르게 확장되고 있다. 국내 바이오 기업도 다국적사와의 공동개발 계약 체결이 잇따랐다.",
+    "published_at": "2026-05-06T09:00:00",
+    "url": "https://www.cosinkorea.com/news/mrna-platform-expansion"
+  }
+]
